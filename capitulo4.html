@@ -60,13 +60,26 @@
       <p>Vamos comparar os operadores lógicos utilizando tabelas que indicam os valores que cada comparação pode assumir, a fim de relacionar esses operadores. Para isso, faremos uso de uma tabela verdade - que é uma tabela com todas as possíveis combinações dos valores lógicos (verdadeiro ou falso) das proposições e dos conectivos (operadores lógicos) utilizados. A seguir, temos a representação de duas variáveis, cor e ano, e um valor que ela pode assumir na execução do programa. Nas tabelas verdade, utilizamos uma letra, geralmente p e q, para representar uma proposição ("o carro é da cor azul", "o ano do caarro é 2017").</p>
       <p><b>const cor = "Azul" // (p)</b></p>
       <p><b>const ano = 2017 // (q)</b></p>
+      <br>
       <p>A Tabela 4.3 apresenta a tabela verdade da negação, representada pelo símbolo (!). <br> Ela pode ser aplicada a apenas uma proposição.</p>
       <img src="imagens/capitulo4/img11.png" alt="Imagem da tabela de negação.">
       <p>A negação é o mais simples dos operadores relacionais. Ela inverte o resultado (verdadeiro ou falso) de uma condição. Equivale ao sinal de diferente (!=) quando puder ser aplicada. Por exemplo, os testes a seguir relizam a mesma verificação.</p>
       <p><b>if (!cor == "Azul") { ... }</b></p>
       <p><b>if (cor != "Azul") { ... }</b></p>
-
-      <p>Parei na página 77</p>
+      <br>
+      <p>A conjunção, representada pelos símbolos &&, reflete a ideia da simultaneidade. <br> A Tabela 4.4 expressa os valores resultantes para as proposições p e q, usando a conjunção.
+      </p>
+      <img src="imagens/capitulo4/img12.png" alt="Imagem da tabela de conjunção E.">
+      <p>Na conjunção, como observado na Tabela 4.4, a expressão só retorna verdadeiro se todas as comparações forem verdadeiras. Se um cliente quer um carro azul e de 2017, ele só será atendido se as duas condições forem satisfeitas. São exemplos de condições utilizando &&.</p>
+      <p><b>if (cor == "Azul" && ano == 2017) { ... }</b></p>
+      <p><b>if (cor == "Cinza" && ano < 2017) { ... }</b></p>
+      <p><b>if (ano >= "2012" && ano <= 2017) { ... }</b></p>
+      <p><b>if (cor != "Azul" && cor != "Vermelho") { ... }</b></p>
+      <p>Observe a sintaxe dos dois últimos exemplos. Quando uma mesma variável é utilizada na condição, ela deve ser repetida em cada comparação.</p>
+      <br>
+      <p>Já a disjunção (||) reflete uma noção de que pelo menos uma das condições deve ser verdadeira, para que o resultado seja verdadeiro. A Tabela 4.5 representa a disjunção.</p>
+      <img src="imagens/capitulo4/img13.png" alt="Imagem da tabela de disjunção OU.">
+      <p>Parei na página 79</p>
     </div>
     
 </body>
