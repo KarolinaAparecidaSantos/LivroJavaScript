@@ -79,6 +79,14 @@
       <br>
       <p>Já a disjunção (||) reflete uma noção de que pelo menos uma das condições deve ser verdadeira, para que o resultado seja verdadeiro. A Tabela 4.5 representa a disjunção.</p>
       <img src="imagens/capitulo4/img13.png" alt="Imagem da tabela de disjunção OU.">
+      <p>Na disjunção, no mínimo uma das condições deve ser verdadeira. Agora, nosso cliente do exemplo quer um carro de cor azul ou de 2017. Qualquer carro em que uma dessas condições for verdadeira serve para este cliente. Para criar a disjunção, utilize dois símbolos ||.</p>
+      <p>São exemplos de condições que utilizam o operador ||.</p>
+      <p><b>if (cor == "Azul" || ano == 2017) { ... }</b></p>
+      <p><b>if (cor == "Azul" || cor == "Branco") { ... }</b></p>
+      <p><b>if ((cor == "Azul" || cor == "Branco") && ano == 2017) { ... }</b></p>
+      <p><b>if (cor == "Azul" && (ano == 2016 || ano == 2017)) { ... }</b></p>
+      <p>Nos dois últimos exemplos, foram utilizados juntos os operadores And (&&) e Or (||). É fundamental o uso de parênteses para indicar a ordem de precedência das comparações e evitar problemas de interpretação. Oserve a última linha dos exemplos: se os parênteses não fossem utilizados, qualquer veículo de 2017 seria selecionado (pois a interpretação iria ocorrer da esquerda para a direita: veículos da cor "azul" e de 2016, ou de 2017).</p>
+
       <p>Parei na página 79</p>
     </div>
     
